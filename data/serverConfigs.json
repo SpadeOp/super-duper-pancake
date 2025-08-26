@@ -1,0 +1,83 @@
+{
+  "1403261640060833882": {
+    "bumpReminder": {
+      "enabled": true,
+      "roleId": "1403262507388371036",
+      "channelId": "1403262563260694558",
+      "message": "Server Bump",
+      "setupAt": 1756230568740,
+      "lastBumpTime": 1756242338758,
+      "lastBumpUser": "1102620083064418444"
+    }
+  },
+  "1404673126012289054": {
+    "lastNuke": {
+      "guildName": "⋆｡ﾟ☁ 𝑳𝒖𝒏𝒂𝒓 𝑪𝒂𝒇𝒆 ☁ﾟ｡⋆",
+      "memberCount": 4,
+      "channelCount": 4,
+      "roleCount": 36,
+      "nukedBy": "1403249675695296522",
+      "nukedAt": 1755294436078,
+      "reason": "aa"
+    },
+    "tickets": {
+      "categoryId": "1406031672310497302",
+      "staffRoleId": "1405998159838052575",
+      "setupBy": "1403249675695296522",
+      "setupAt": 1755295341635
+    }
+  },
+  "1403785053145927871": {
+    "moderationChannel": null,
+    "welcomeChannel": null,
+    "welcomeMessage": "Welcome to the server!",
+    "autoWarnPunishment": true,
+    "autoWarnThreshold": 3,
+    "logChannel": null,
+    "levelingEnabled": true,
+    "levelingChannel": null,
+    "levelingCooldown": 60000,
+    "xpBoost": null,
+    "bumpReminder": {
+      "enabled": false,
+      "roleId": "1403797109437890683",
+      "channelId": "1403785996453281934",
+      "message": "BUMP IT BOZO",
+      "setupAt": 1756231572788,
+      "disabledAt": 1756231837535
+    }
+  },
+  "1402731512079712266": {
+    "moderationChannel": null,
+    "welcomeChannel": null,
+    "welcomeMessage": "Welcome to the server!",
+    "autoWarnPunishment": true,
+    "autoWarnThreshold": 3,
+    "logChannel": null,
+    "levelingEnabled": true,
+    "levelingChannel": null,
+    "levelingCooldown": 60000,
+    "xpBoost": null,
+    "bumpReminder": {
+      "enabled": false,
+      "roleId": "1403074670369964052",
+      "channelId": "1402731513753374775",
+      "message": "BUMPTest",
+      "setupAt": 1756231855941,
+      "disabledAt": 1756233958439
+    }
+  },
+  "1408424003709960312": {
+    "memeConfig": {
+      "1410006333008121906": {
+        "channelId": "1410006333008121906",
+        "channelName": "﹒spam",
+        "interval": 960000,
+        "enabled": true,
+        "setupBy": "1403249675695296522",
+        "setupAt": 1756242299267,
+        "lastPosted": 0
+      }
+    }
+  }
+}

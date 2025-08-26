@@ -1,0 +1,314 @@
+{
+  "clone_1756241291567": {
+    "id": "clone_1756241291567",
+    "name": "[CLONE] TESTBACKUP",
+    "guildId": "1408746534513938535",
+    "guildName": "test (𝗕𝗲𝗿𝗹𝗶𝗻 - 夜)",
+    "createdBy": "1403249675695296522",
+    "createdAt": 1756241291567,
+    "isCloneBackup": true,
+    "includeMessages": false,
+    "includeBans": true,
+    "includeSettings": true,
+    "data": {
+      "guild": {
+        "name": "test (𝗕𝗲𝗿𝗹𝗶𝗻 - 夜)",
+        "description": "",
+        "icon": "https://cdn.discordapp.com/icons/1408746534513938535/b9c76f1caee503554566568c6a6373d2.webp?size=1024",
+        "banner": null,
+        "splash": null,
+        "verificationLevel": 0,
+        "defaultMessageNotifications": 0,
+        "explicitContentFilter": 0,
+        "preferredLocale": "en-US",
+        "afkChannelId": null,
+        "afkTimeout": 300,
+        "systemChannelId": "1408746535327367221",
+        "systemChannelFlags": 0,
+        "rulesChannelId": null,
+        "publicUpdatesChannelId": null
+      },
+      "roles": [
+        {
+          "id": "1408746858951610532",
+          "name": "𝑳𝒖𝒏𝒂𝒓 𝑶𝒑𝒉𝒆𝒍𝒊𝒂",
+          "color": 0,
+          "permissions": "8",
+          "position": 6,
+          "hoist": false,
+          "mentionable": false,
+          "managed": true
+        },
+        {
+          "id": "1408811364947984546",
+          "name": "𓇻・Founder",
+          "color": 16711684,
+          "permissions": "0",
+          "position": 9,
+          "hoist": true,
+          "mentionable": false,
+          "managed": false
+        },
+        {
+          "id": "1408811793597599837",
+          "name": "𓇻・Admin",
+          "color": 65509,
+          "permissions": "8",
+          "position": 8,
+          "hoist": true,
+          "mentionable": false,
+          "managed": false
+        },
+        {
+          "id": "1408812003878895686",
+          "name": "𓇻・Bot",
+          "color": 11342935,
+          "permissions": "8",
+          "position": 7,
+          "hoist": false,
+          "mentionable": false,
+          "managed": false
+        },
+        {
+          "id": "1408812204282609694",
+          "name": "𓇻・Member",
+          "color": 724380,
+          "permissions": "110088605139520",
+          "position": 5,
+          "hoist": true,
+          "mentionable": false,
+          "managed": false
+        },
+        {
+          "id": "1408823472255271005",
+          "name": "carl-bot",
+          "color": 0,
+          "permissions": "573242775563510",
+          "position": 4,
+          "hoist": false,
+          "mentionable": false,
+          "managed": true
+        },
+        {
+          "id": "1408828239723499644",
+          "name": "cafeBot",
+          "color": 0,
+          "permissions": "8",
+          "position": 3,
+          "hoist": false,
+          "mentionable": false,
+          "managed": true
+        },
+        {
+          "id": "1408828397915996285",
+          "name": "Mimu",
+          "color": 0,
+          "permissions": "1007021169",
+          "position": 2,
+          "hoist": false,
+          "mentionable": false,
+          "managed": true
+        },
+        {
+          "id": "1408839233266778306",
+          "name": "Discohook Utils",
+          "color": 0,
+          "permissions": "275684617280",
+          "position": 1,
+          "hoist": false,
+          "mentionable": false,
+          "managed": true
+        }
+      ],
+      "categories": [
+        {
+          "id": "1408785799087915150",
+          "name": "𖤝 ⁰¹ 𔘓.ᐟ   ₊ ѕραwn  ༯",
+          "position": 0,
+          "permissionOverwrites": [
+            {
+              "id": "1408746534513938535",
+              "type": 0,
+              "allow": "1024",
+              "deny": "274877908992"
+            }
+          ]
+        },
+        {
+          "id": "1408788603504558091",
+          "name": "𖤝 ⁰² 𔘓.ᐟ   ₊ вᴏᴀяᴅ    ༯",
+          "position": 1,
+          "permissionOverwrites": []
+        },
+        {
+          "id": "1408788588392353863",
+          "name": "𖤝 ⁰³ 𔘓.ᐟ   ₊ ʏᴏᴜ   ༯",
+          "position": 2,
+          "permissionOverwrites": []
+        },
+        {
+          "id": "1408788466678108343",
+          "name": "𖤝 ⁰⁴ 𔘓.ᐟ   ₊ ѕσcιαℓ     ༯",
+          "position": 3,
+          "permissionOverwrites": []
+        },
+        {
+          "id": "1408788622026473513",
+          "name": "𖤝 ⁰⁵ 𔘓.ᐟ   ₊ вσт    ༯",
+          "position": 4,
+          "permissionOverwrites": []
+        }
+      ],
+      "channels": [
+        {
+          "id": "1408746535327367221",
+          "name": "﹒welcome",
+          "type": 0,
+          "position": 0,
+          "parentId": "1408785799087915150",
+          "topic": null,
+          "nsfw": false,
+          "rateLimitPerUser": 0,
+          "permissionOverwrites": [
+            {
+              "id": "1408746534513938535",
+              "type": 0,
+              "allow": "1024",
+              "deny": "274877908992"
+            }
+          ]
+        },
+        {
+          "id": "1408788255247433800",
+          "name": "﹒updates",
+          "type": 0,
+          "position": 0,
+          "parentId": "1408788603504558091",
+          "topic": "",
+          "nsfw": false,
+          "rateLimitPerUser": 0,
+          "permissionOverwrites": []
+        },
+        {
+          "id": "1408795481437638787",
+          "name": "﹒roles",
+          "type": 0,
+          "position": 1,
+          "parentId": "1408788588392353863",
+          "topic": null,
+          "nsfw": false,
+          "rateLimitPerUser": 0,
+          "permissionOverwrites": []
+        },
+        {
+          "id": "1408795566628016139",
+          "name": "﹒intro",
+          "type": 0,
+          "position": 0,
+          "parentId": "1408788588392353863",
+          "topic": null,
+          "nsfw": false,
+          "rateLimitPerUser": 0,
+          "permissionOverwrites": []
+        },
+        {
+          "id": "1408795744692994190",
+          "name": "﹒chat",
+          "type": 0,
+          "position": 0,
+          "parentId": "1408788466678108343",
+          "topic": null,
+          "nsfw": false,
+          "rateLimitPerUser": 0,
+          "permissionOverwrites": []
+        },
+        {
+          "id": "1408795786644557845",
+          "name": "﹒img",
+          "type": 0,
+          "position": 1,
+          "parentId": "1408788466678108343",
+          "topic": null,
+          "nsfw": false,
+          "rateLimitPerUser": 0,
+          "permissionOverwrites": []
+        },
+        {
+          "id": "1408795821687832716",
+          "name": "﹒spam",
+          "type": 0,
+          "position": 2,
+          "parentId": "1408788466678108343",
+          "topic": null,
+          "nsfw": false,
+          "rateLimitPerUser": 0,
+          "permissionOverwrites": []
+        },
+        {
+          "id": "1408796791394140251",
+          "name": "﹒gg／ruz6vhph8v",
+          "type": 15,
+          "position": 0,
+          "parentId": null,
+          "topic": null,
+          "nsfw": false,
+          "rateLimitPerUser": 0,
+          "permissionOverwrites": []
+        },
+        {
+          "id": "1408797675037528195",
+          "name": "﹒cmd",
+          "type": 0,
+          "position": 0,
+          "parentId": "1408788622026473513",
+          "topic": null,
+          "nsfw": false,
+          "rateLimitPerUser": 0,
+          "permissionOverwrites": []
+        },
+        {
+          "id": "1408797786429849781",
+          "name": "﹒leave",
+          "type": 0,
+          "position": 1,
+          "parentId": "1408785799087915150",
+          "topic": null,
+          "nsfw": false,
+          "rateLimitPerUser": 0,
+          "permissionOverwrites": [
+            {
+              "id": "1408746534513938535",
+              "type": 0,
+              "allow": "1024",
+              "deny": "274877908992"
+            }
+          ]
+        },
+        {
+          "id": "1408798261447495710",
+          "name": "﹒rules",
+          "type": 0,
+          "position": 1,
+          "parentId": "1408788603504558091",
+          "topic": "",
+          "nsfw": false,
+          "rateLimitPerUser": 0,
+          "permissionOverwrites": []
+        }
+      ],
+      "emojis": [],
+      "bans": [],
+      "botSettings": {
+        "automod": {},
+        "welcome": {},
+        "moderation": {
+          "logChannel": null,
+          "autoWarnPunishment": true,
+          "autoWarnThreshold": 3
+        },
+        "economy": {},
+        "leveling": {}
+      }
+    }
+  }
+}

@@ -1,0 +1,72 @@
+{
+    "defaultPrefix": "!",
+    "botSettings": {
+        "status": "online",
+        "activity": {
+            "name": "♡ Berlin",
+            "type": "WATCHING",
+            "epicMode": true
+        }
+    },
+    "features": {
+        "moderation": true,
+        "autoModeration": true,
+        "fun": true,
+        "logging": true,
+        "appeals": true,
+        "reminders": true
+    },
+    "limits": {
+        "maxWarningsPerUser": 10,
+        "maxAppealsPerUser": 3,
+        "maxRemindersPerUser": 5,
+        "commandCooldown": 3000
+    },
+    "colors": {
+        "success": "#9370DB",
+        "error": "#8B008B",
+        "warning": "#DA70D6",
+        "info": "#9370DB",
+        "primary": "#8A2BE2",
+        "secondary": "#B19CD9",
+        "accent": "#9370DB",
+        "moderation": "#8A2BE2",
+        "economy": "#8A2BE2",
+        "games": "#8A2BE2",
+        "pets": "#8A2BE2",
+        "premium": "#663399",
+        "gradient": "#E6E6FA"
+    },
+    "emojis": {
+        "success": "✓",
+        "error": "✗",
+        "warning": "!",
+        "info": "i",
+        "loading": "~",
+        "money": "$",
+        "diamond": "♦",
+        "star": "★",
+        "crown": "♔",
+        "fire": "※",
+        "sparkles": "<a:Sparkles:1403291577845284955>",
+        "rocket": "↑",
+        "magic": "✧",
+        "shield": "⚡",
+        "premium": "<a:Sparkles:1403291577845284955>",
+        "heart": "<a:8368_Flying_Hearts_Pink:1403781851390414971>",
+        "cherry": "❀",
+        "rose": "✿",
+        "ribbon": "<a:emojigg_Bow:1403291217583935523>",
+        "crystal": "◆",
+        "butterfly": "<:Animes:1404879067441795162>",
+        "fairy": "<:smugwuzetian:1404884619555373210>",
+        "unicorn": "❅",
+        "clock": "◔",
+        "music": "♪",
+        "arrow": "→",
+        "check": "✓",
+        "cross": "✗",
+        "dot": "•",
+        "circle": "○"
+    }
+}

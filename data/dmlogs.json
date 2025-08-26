@@ -1,0 +1,63 @@
+{
+  "logs": [
+    {
+      "userId": "1403249675695296522",
+      "userTag": "ayy.lin",
+      "username": "ayy.lin",
+      "content": "testfinal",
+      "timestamp": "2025-08-25T15:58:54.176Z",
+      "direction": "incoming",
+      "attachments": [],
+      "embeds": false,
+      "messageId": "1409567724262264833"
+    },
+    {
+      "userId": "1403249675695296522",
+      "userTag": "ayy.lin",
+      "username": "ayy.lin",
+      "content": "LMAOOO",
+      "timestamp": "2025-08-25T16:04:50.429Z",
+      "direction": "incoming",
+      "attachments": [],
+      "embeds": false,
+      "messageId": "1409569218554368030"
+    },
+    {
+      "userId": "1403249675695296522",
+      "userTag": "ayy.lin",
+      "username": "ayy.lin",
+      "content": "OK",
+      "timestamp": "2025-08-25T16:04:50.937Z",
+      "direction": "incoming",
+      "attachments": [],
+      "embeds": false,
+      "messageId": "1409569220794126417"
+    },
+    {
+      "userId": "1403249675695296522",
+      "userTag": "ayy.lin",
+      "username": "ayy.lin",
+      "content": "THIS IS SO COOL",
+      "timestamp": "2025-08-25T16:04:52.727Z",
+      "direction": "incoming",
+      "attachments": [],
+      "embeds": false,
+      "messageId": "1409569228272435251"
+    },
+    {
+      "userId": "1403249675695296522",
+      "userTag": "ayy.lin",
+      "username": "ayy.lin",
+      "content": "NGL",
+      "timestamp": "2025-08-25T16:04:53.464Z",
+      "direction": "incoming",
+      "attachments": [],
+      "embeds": false,
+      "messageId": "1409569231334539346"
+    }
+  ],
+  "settings": {
+    "notifyOwner": false,
+    "ownerId": null
+  }
+}

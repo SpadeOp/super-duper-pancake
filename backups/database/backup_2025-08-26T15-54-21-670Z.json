@@ -1,0 +1,206 @@
+{
+  "id": "backup_2025-08-26T15-54-21-670Z",
+  "timestamp": "2025-08-26T15:54:21.670Z",
+  "version": "1.0",
+  "metadata": {
+    "tables": [
+      "admin_monitor_configs",
+      "admin_activity_logs",
+      "admin_warnings"
+    ],
+    "rowCounts": {
+      "admin_monitor_configs": 1,
+      "admin_activity_logs": 2,
+      "admin_warnings": 0
+    },
+    "size": 0,
+    "checksum": null
+  },
+  "schema": {
+    "admin_monitor_configs": [
+      {
+        "column_name": "id",
+        "data_type": "integer",
+        "is_nullable": "NO",
+        "column_default": "nextval('admin_monitor_configs_id_seq'::regclass)"
+      },
+      {
+        "column_name": "guild_id",
+        "data_type": "character varying",
+        "is_nullable": "NO",
+        "column_default": null
+      },
+      {
+        "column_name": "role_id",
+        "data_type": "character varying",
+        "is_nullable": "NO",
+        "column_default": null
+      },
+      {
+        "column_name": "inactive_days",
+        "data_type": "integer",
+        "is_nullable": "NO",
+        "column_default": "2"
+      },
+      {
+        "column_name": "max_warnings",
+        "data_type": "integer",
+        "is_nullable": "NO",
+        "column_default": "3"
+      },
+      {
+        "column_name": "is_active",
+        "data_type": "boolean",
+        "is_nullable": "NO",
+        "column_default": "true"
+      },
+      {
+        "column_name": "created_at",
+        "data_type": "timestamp without time zone",
+        "is_nullable": "YES",
+        "column_default": "now()"
+      },
+      {
+        "column_name": "updated_at",
+        "data_type": "timestamp without time zone",
+        "is_nullable": "YES",
+        "column_default": "now()"
+      }
+    ],
+    "admin_activity_logs": [
+      {
+        "column_name": "id",
+        "data_type": "integer",
+        "is_nullable": "NO",
+        "column_default": "nextval('admin_activity_logs_id_seq'::regclass)"
+      },
+      {
+        "column_name": "guild_id",
+        "data_type": "character varying",
+        "is_nullable": "NO",
+        "column_default": null
+      },
+      {
+        "column_name": "user_id",
+        "data_type": "character varying",
+        "is_nullable": "NO",
+        "column_default": null
+      },
+      {
+        "column_name": "role_id",
+        "data_type": "character varying",
+        "is_nullable": "NO",
+        "column_default": null
+      },
+      {
+        "column_name": "last_message_at",
+        "data_type": "timestamp without time zone",
+        "is_nullable": "NO",
+        "column_default": null
+      },
+      {
+        "column_name": "created_at",
+        "data_type": "timestamp without time zone",
+        "is_nullable": "YES",
+        "column_default": "now()"
+      },
+      {
+        "column_name": "updated_at",
+        "data_type": "timestamp without time zone",
+        "is_nullable": "YES",
+        "column_default": "now()"
+      }
+    ],
+    "admin_warnings": [
+      {
+        "column_name": "id",
+        "data_type": "integer",
+        "is_nullable": "NO",
+        "column_default": "nextval('admin_warnings_id_seq'::regclass)"
+      },
+      {
+        "column_name": "guild_id",
+        "data_type": "character varying",
+        "is_nullable": "NO",
+        "column_default": null
+      },
+      {
+        "column_name": "user_id",
+        "data_type": "character varying",
+        "is_nullable": "NO",
+        "column_default": null
+      },
+      {
+        "column_name": "role_id",
+        "data_type": "character varying",
+        "is_nullable": "NO",
+        "column_default": null
+      },
+      {
+        "column_name": "warning_count",
+        "data_type": "integer",
+        "is_nullable": "NO",
+        "column_default": "0"
+      },
+      {
+        "column_name": "last_warning_at",
+        "data_type": "timestamp without time zone",
+        "is_nullable": "YES",
+        "column_default": null
+      },
+      {
+        "column_name": "role_removed_at",
+        "data_type": "timestamp without time zone",
+        "is_nullable": "YES",
+        "column_default": null
+      },
+      {
+        "column_name": "created_at",
+        "data_type": "timestamp without time zone",
+        "is_nullable": "YES",
+        "column_default": "now()"
+      },
+      {
+        "column_name": "updated_at",
+        "data_type": "timestamp without time zone",
+        "is_nullable": "YES",
+        "column_default": "now()"
+      }
+    ]
+  },
+  "data": {
+    "admin_monitor_configs": [
+      {
+        "id": 1,
+        "guild_id": "1403261640060833882",
+        "role_id": "1403262470407196675",
+        "inactive_days": 2,
+        "max_warnings": 3,
+        "is_active": true,
+        "created_at": "2025-08-26T12:39:56.258Z",
+        "updated_at": "2025-08-26T12:39:56.258Z"
+      }
+    ],
+    "admin_activity_logs": [
+      {
+        "id": 7,
+        "guild_id": "1403261640060833882",
+        "user_id": "1135502175959785533",
+        "role_id": "1403262470407196675",
+        "last_message_at": "2025-08-26T13:06:40.566Z",
+        "created_at": "2025-08-26T12:52:02.317Z",
+        "updated_at": "2025-08-26T13:06:40.566Z"
+      },
+      {
+        "id": 1,
+        "guild_id": "1403261640060833882",
+        "user_id": "1325716611998416918",
+        "role_id": "1403262470407196675",
+        "last_message_at": "2025-08-26T13:19:47.193Z",
+        "created_at": "2025-08-26T12:39:56.503Z",
+        "updated_at": "2025-08-26T13:19:47.193Z"
+      }
+    ],
+    "admin_warnings": []
+  }
+}
